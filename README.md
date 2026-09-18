@@ -1,0 +1,21 @@
+# Komentár k zákonu č. 530/2003 Z. z., o obchodnom registri
+
+Odborný komentár k slovenskému Zákonu o obchodnom registri — jeho hlavnému, samostatnému predmetu úpravy (Čl. I, § 1 – § 15j), teda **45 paragrafových jednotiek** s doslovným znením a vecným výkladom.
+
+Konsolidované znenie k **1. 6. 2026**, zdroj [slov-lex.sk](https://www.slov-lex.sk/static/SK/ZZ/2003/530/20260601.html).
+
+## Obsah
+
+Viz [INDEX.md](INDEX.md) — kompletný prehľad kapitol podľa systematiky zákona (predmet úpravy, zapisované údaje a zbierka listín, priebeh registrácie, osobitné ustanovenia k zápisu jednotlivých typov subjektov a cezhraničných operácií, vyberanie a platenie, nahliadanie do registra, prechodné a záverečné ustanovenia). Podrobný popis metódy je v [00-uvod.md](00-uvod.md).
+
+## Metóda
+
+Komentár vznikol **výhradne z miestne dostupných materiálov** (konsolidované znenie zo Slov-Lex), bez využitia živej právnej databázy. **Judikatúra nie je súčasťou tejto verzie** — bude doplnená v samostatnej neskoršej fáze, rovnako ako u sesterských komentárov tohto autora.
+
+## Licencia
+
+Tento komentár je licencovaný pod **Apache License 2.0** — pozri [LICENSE](LICENSE). Výkladový text je © 2026 Vojtěch Říha. Doslovné znenia zákona sú úradným dielom vylúčeným z autorskoprávnej ochrany. Komentár je poskytovaný „tak, ako je", bez záruky správnosti či úplnosti, a nie je autoritatívnym právnym stanoviskom.
+
+## Ďalšie komentáre
+
+Viac komentárov k slovenskému a českému právu na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
