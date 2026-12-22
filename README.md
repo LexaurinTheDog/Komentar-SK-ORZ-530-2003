@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 530/2003 Z. z., o obchodnom registri
 
+> **Upozornenie:** Podľa Slov-Lexu bol predpis zrušený ustanovením čl. I § 128 bod 1 zákona č. 29/2026 Z. z. o obchodnom registri a o zmene a doplnení niektorých zákonov (zákon o obchodnom registri) s účinnosťou od 17. 8. 2026; komentované znenie bolo účinné do 16. 8. 2026. Komentár zachytáva predchádzajúci právny stav a nie je výkladom platného práva (pozri komentár k zákonu č. 29/2026 Z. z., [Komentar-SK-ZOR-29-2026](https://github.com/LexaurinTheDog/Komentar-SK-ZOR-29-2026)).
+
 Odborný komentár k slovenskému Zákonu o obchodnom registri — jeho hlavnému, samostatnému predmetu úpravy (Čl. I, § 1 – § 15j), teda **45 paragrafových jednotiek** s doslovným znením a vecným výkladom.
 
 Konsolidované znenie k **1. 6. 2026**, zdroj [slov-lex.sk](https://www.slov-lex.sk/static/SK/ZZ/2003/530/20260601.html).
