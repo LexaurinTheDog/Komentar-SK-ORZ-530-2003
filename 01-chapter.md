@@ -263,6 +263,12 @@ Odseky 9 a 10 stanovujú **hmotnoprávne povinnosti fyzických osôb oprávnený
 
 Odsek 11 upravuje osobitný postup pri **ukladaní notárskeho osvedčenia** súvisiaceho s cezhraničnou premenou (podľa poznámky pod čiarou 5a) — notár ukladá listinu do zbierky listín registrového súdu výlučne elektronicky, pričom súd následne bezodkladne zasiela osvedčenie prostredníctvom systému prepojenia registrov príslušnému zahraničnému registru, v ktorom je zúčastnená alebo nástupnícka zahraničná osoba zapísaná. Toto ustanovenie zabezpečuje synchronizáciu informácií medzi vnútroštátnymi registrami zúčastnenými na cezhraničnej transakcii bez potreby manuálnej komunikácie medzi orgánmi rôznych členských štátov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/36/2020](https://obcan.justice.sk/content/public/item/f16e0d39-579e-43d5-a912-37abae4dd9c8) — 29. 7. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-36-2020.md)
+  > „Zapísanou osobou podľa písm. a/ sa rozumie osoba uvedená v ustanovení § 27 ods. 2 Obchodného zákonníka (v mene ktorej môže v prípade právnickej osoby podať návrh štatutárny orgán, likvidátor, správca konkurznej podstaty, prípadne osoba nimi splnomocnená podľa § 5 ods. 3 ZOR).“
+  *Poznámka:* Rozhodnutie vychádza zo znenia, v ktorom § 5 ods. 1 členil navrhovateľov na písm. a/ a b/ a na splnomocnenie odkazoval § 5 ods. 3; v aktuálnom znení § 5 ods. 1 písmená neobsahuje a § 5 ods. 3 má iný obsah.
+
 ### § 5b
 
 > (1) Návrh na zápis možno podať aj prostredníctvom okresného úradu, ktorý plní úlohy jednotného kontaktného miesta6ca) (ďalej len „jednotné kontaktné miesto"). Jednotné kontaktné miesto zabezpečí doručenie návrhu na zápis a jeho príloh registrovému súdu uvedenému v návrhu na zápis v lehote a spôsobom podľa osobitného predpisu.6cb) Jednotné kontaktné miesto doručí návrh na zápis spolu s jeho prílohami elektronickými prostriedkami.
@@ -341,6 +347,13 @@ Odsek 2 dopĺňa túto kontrolu o väzbu na **referenčné registre** (nadväzuj
 Odsek 3 definuje, čo sa považuje za **neúplný návrh** — podanie mimo predpísaného tlačiva (s výnimkou podania cez jednotné kontaktné miesto, kde platí odlišný procesný režim podľa § 5b až 5d), chýbanie požadovaných údajov, uvádzanie výlučne nezapisovaných údajov, nezrozumiteľnosť návrhu alebo rozpor s referenčnými údajmi podľa odseku 2. Klasifikácia návrhu ako neúplného má procesné dôsledky nadväzujúce na ďalšie ustanovenia zákona (najmä § 8) upravujúce postup súdu pri vadách návrhu a plynutie lehôt.
 
 Odsek 4 rieši situáciu, keď návrh **obsahuje nadbytočné údaje** nespadajúce do rozsahu zapisovaných skutočností podľa tohto alebo osobitného zákona — na takéto údaje registrový súd jednoducho neprihliada (neodmieta celý návrh, ale ignoruje len nadbytočnú časť), čím sa zabezpečuje, že rozsah zápisu ostáva striktne v medziach taxatívneho výpočtu podľa § 2 a nemôže byť rozšírený jednostranným tvrdením navrhovateľa.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Sžfk/21/2019](https://www.nssud.sk/rozhodovacia-cinnost/) — 28. 10. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Sžfk-21-2019.md)
+  > „Vo vzťahu k základnému imaniu dáva kasačný súd do pozornosti, že rozsah skúmania registrovým súdom pred zápisom do obchodného registra sa obmedzuje v súlade s § 6 ods. 1 písm. e) zákona č. 530/2003 Z. z. o obchodnom registri a o zmene a doplnení niektorých zákonov v účinnom znení len na to, či údaje uvedené v návrhu na zápis sa zhodujú s údajmi vyplývajúcimi z predložených príloh.“
+- *NS SR* [5Obdo/46/2017](https://www.nsud.sk/data/att/2fa/563749.43726e.pdf) — 18. 10. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-46-2017.md)
+  > „K uvedenému dovolaciemu dôvodu dovolací súd uvádza, že súd prvej inštancie, ako aj odvolací súd pri rozhodovaní o návrhu na zápis zmeny do obchodného registra museli posúdiť navrhované doklady z formálneho hľadiska, v zmysle ustanovenia § 6 zákona č. 530/2003 Z. z. o obchodnom registri (ďalej len „zákon OR“). Predovšetkým zisťovali, či údaje uvedené v návrhu na zápis sa zhodujú s údajmi vyplývajúcimi z predložených príloh (§ 6 ods. 1 písm. e/). Takýto postup im ukladá zákon OR.“
 
 ### § 7
 
@@ -458,3 +471,8 @@ Odseky 15 a 16 upravujú preverovanie pri **fúzii a rozdelení** obchodných sp
 Odsek 20 zavádza previerku **nedoplatkov na sociálnom poistení** zakladateľa pred zápisom spoločnosti s ručením obmedzeným (s výnimkou zahraničného zakladateľa) — ide o pomerne mladé ustanovenie reagujúce na prax zakladania spoločností osobami s neuhradenými záväzkami voči Sociálnej poisťovni. Odsek 21 zavádza dvojitú previerku pri zápise osôb do funkcií štatutárnych orgánov, členov dozorných orgánov, vedúcich organizačných zložiek a prokuristov — jednak v **registri diskvalifikácií** (overenie, že osoba nie je vylúčená z výkonu takejto funkcie, typicky v dôsledku predchádzajúceho porušenia povinností pri riadení inej spoločnosti alebo neuspokojenia veriteľov), jednak (pri štatutárnom orgáne alebo jeho členovi v spoločnosti s ručením obmedzeným) v **registri vydaných poverení na vykonanie exekúcie** (overenie, že osoba nie je evidovaná ako povinný v exekučnom konaní) — obe previerky predstavujú nástroje ochrany integrity podnikateľského prostredia pred rizikovými osobami. Odsek 22 rozširuje obdobnú previerku (konanie o zrušení, zrušenie súdom, účinky konkurzu či reštrukturalizácie, a register vydaných poverení na exekúciu) aj na zápis zmeny spoločníka v spoločnosti s ručením obmedzeným, teda na prevod obchodného podielu.
 
 Odsek 23 previerkou nadväzuje na § 2 ods. 3 — pred zápisom údajov o konečnom užívateľovi výhod súd overuje, že zapisovaná právnická osoba nie je subjektom zapísaným v registri partnerov verejného sektora (kde by evidencia konečného užívateľa výhod prebiehala duplicitne podľa osobitného zákona). Odseky 24 až 26 napokon upravujú previerku pri zápise osobitných štatútov — **registrovaný sociálny podnik**, **evidovaný rodinný podnik** a **registrovaný rodinný podnik** — vo všetkých troch prípadoch súd z predložených listín overuje, či bol zapisovanej osobe príslušný štatút skutočne priznaný (resp. či ide o evidovaný subjekt) podľa osobitného predpisu upravujúceho tieto kategórie; ide o pomerne novú kategóriu zápisov reflektujúcu rozvoj sociálnej ekonomiky a legislatívnej podpory rodinného podnikania.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Obdo/54/2020](https://obcan.justice.sk/content/public/item/c050c322-043b-4174-b896-29b51f2360a1) — 30. 9. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-54-2020.md)
+  > „Osobe, ktorá má priznané postavenie osoby s dlhodobým pobytom v inom členskom štáte, zákon o pobyte cudzincov len zjednodušuje proces udelenia prechodného pobytu tým, že nemusí prikladať k žiadosti o prechodný pobyt doklad potvrdzujúci bezúhonnosť, rovnako ako nemusí ani predkladať potvrdenie, že netrpí chorobou ohrozujúcou verejné zdravie, neznamená to však v zmysle slovenskej právnej úpravy, že by táto osoba mala povolený pobyt na území SR, teda že by spĺňala podmienky v zmysle § 7 ods. 14 zákona č. 530/2003 Z. z.“
