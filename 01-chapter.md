@@ -137,6 +137,24 @@ Odsek 8 upravuje osobitné údaje pri **splynutí, zlúčení a rozdelení spolo
 
 Odsek 9 ukladá registrovému súdu **povinnosť pracovať s aktuálnymi referenčnými údajmi** — ide o väzbu na referenčné registre verejnej správy (najmä register fyzických osôb, register právnických osôb), z ktorých súd overuje správnosť zapisovaných údajov, čo znižuje riziko chybných alebo neaktuálnych zápisov a je súčasťou širšej koncepcie eGovernmentu.
 
+**Identifikácia spoločníka a konateľa v rozhodnutiach Okresného súdu Trenčín**
+
+**České rodné číslo alebo číslo preukazu totožnosti?** V návrhu bolo uvedené číslo preukazu totožnosti, kým rozhodnutie jediného spoločníka o vymenovaní konateľa uvádzalo české rodné číslo. Pri odmietnutí zápisu išlo o nesúlad návrhu s prílohou podľa § 6 ods. 1 písm. e). Pri zamietnutí námietok súd odôvodnil aj to, prečo považoval návrh za neúplný.
+
+Podľa súdu číslo preukazu umožňuje osobu jednoznačne určiť, pri výmene dokladu sa však môže zmeniť. Pri českom občanovi, ktorý bol konateľom aj spoločníkom, preto súd uprednostnil trvalý identifikátor. České rodné číslo sa podľa neho malo uviesť v poli pre iný identifikačný údaj. V závere uznesenia sa pri spoločníkovi uvádza § 2 ods. 2 písm. b) prvý bod. Údaje spoločníka s. r. o. vtedy upravovalo písm. c) prvý bod, ktoré súd citoval už skôr v odôvodnení.
+
+*Okresný súd Trenčín, uznesenie z 24. 2. 2022, sp. zn. [40Nsre/3/2022](https://obcan.justice.sk/content/public/item/b324670e-31a4-4457-8f32-08078818121f), IČS 3122900946.*
+
+**Chýbajúci údaj a chýbajúca príloha.** V ďalšej veci navrhovateľ nedoložil zmenu adresy bydliska konateľa. Navyše pri spoločníkovi chýbal dátum narodenia a rodné číslo alebo iný identifikačný údaj, ak rodné číslo nebolo pridelené. Navrhovateľ nepredložil prílohu ani s námietkami. Súd námietky zamietol.
+
+Pri čítaní uznesenia treba odlíšiť opis vady od citácie zákona. Súd pri § 6 ods. 3 písm. b) uviedol nezrozumiteľnosť návrhu. Podľa vtedajšieho znenia sa písm. b) týkalo chýbajúcich údajov a nezrozumiteľnosť upravovalo písm. d).
+
+*Okresný súd Trenčín, uznesenie z 10. 1. 2023, sp. zn. [40Nsre/2/2023](https://obcan.justice.sk/content/public/item/03235d75-69b9-4912-a554-e8a57d3f2c60), IČS 3122914957.*
+
+**Údaje o konateľke a spoločníčke v trestnej veci.** Najvyšší súd použil § 2 pri posúdení významu nepravdivých údajov v podkladoch pre zmenu zápisu. Osobitne zohľadnil odvolanie z funkcie konateľky a vylúčenie zo spoločnosti. Výmaz tej istej osoby v oboch postaveniach spojil s porušením záujmu na pravdivosti zápisov. Rozhodoval o trestnej zodpovednosti podľa § 259 ods. 1 písm. g) Trestného zákona.
+
+*NS SR, uznesenie zo dňa 10. 2. 2021, [6Tdo/78/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=122899), ECLI:SK:NSSR:2021:4217010768.1.*
+
 ### § 3
 
 > Obsah zbierky listín
@@ -269,6 +287,10 @@ Odsek 11 upravuje osobitný postup pri **ukladaní notárskeho osvedčenia** sú
   > „Zapísanou osobou podľa písm. a/ sa rozumie osoba uvedená v ustanovení § 27 ods. 2 Obchodného zákonníka (v mene ktorej môže v prípade právnickej osoby podať návrh štatutárny orgán, likvidátor, správca konkurznej podstaty, prípadne osoba nimi splnomocnená podľa § 5 ods. 3 ZOR).“
   *Poznámka:* Rozhodnutie vychádza zo znenia, v ktorom § 5 ods. 1 členil navrhovateľov na písm. a/ a b/ a na splnomocnenie odkazoval § 5 ods. 3; v aktuálnom znení § 5 ods. 1 písmená neobsahuje a § 5 ods. 3 má iný obsah.
 
+**Forma návrhu a originály príloh (§ 5 ods. 2 a 3 v znení z októbra 2020).** Pri návrhu z 28. októbra 2020 navrhovateľ v námietkach vysvetlil, že má originály príloh a nemá kópie, ktoré by mohol podať elektronicky. Súd skúmal aj formu samotného návrhu na zápis zmien. Vychádzal z požiadavky podať návrh prostredníctvom elektronického formulára. Keďže navrhovateľ ani v námietkovom konaní nepredložil návrh elektronicky, súd naň neprihliadal a námietky zamietol.
+
+*Okresný súd Prešov, uznesenie z 26. 11. 2020, sp. zn. [6Nsre/64/2020](https://obcan.justice.sk/content/public/item/b52518cf-8ebf-4dc9-85cd-4be50f05753d), IČS 8120213204. Body 1 a 8 až 10.*
+
 ### § 5b
 
 > (1) Návrh na zápis možno podať aj prostredníctvom okresného úradu, ktorý plní úlohy jednotného kontaktného miesta6ca) (ďalej len „jednotné kontaktné miesto"). Jednotné kontaktné miesto zabezpečí doručenie návrhu na zápis a jeho príloh registrovému súdu uvedenému v návrhu na zápis v lehote a spôsobom podľa osobitného predpisu.6cb) Jednotné kontaktné miesto doručí návrh na zápis spolu s jeho prílohami elektronickými prostriedkami.
@@ -354,6 +376,38 @@ Odsek 4 rieši situáciu, keď návrh **obsahuje nadbytočné údaje** nespadaj�
   > „Vo vzťahu k základnému imaniu dáva kasačný súd do pozornosti, že rozsah skúmania registrovým súdom pred zápisom do obchodného registra sa obmedzuje v súlade s § 6 ods. 1 písm. e) zákona č. 530/2003 Z. z. o obchodnom registri a o zmene a doplnení niektorých zákonov v účinnom znení len na to, či údaje uvedené v návrhu na zápis sa zhodujú s údajmi vyplývajúcimi z predložených príloh.“
 - *NS SR* [5Obdo/46/2017](https://www.nsud.sk/data/att/2fa/563749.43726e.pdf) — 18. 10. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-46-2017.md)
   > „K uvedenému dovolaciemu dôvodu dovolací súd uvádza, že súd prvej inštancie, ako aj odvolací súd pri rozhodovaní o návrhu na zápis zmeny do obchodného registra museli posúdiť navrhované doklady z formálneho hľadiska, v zmysle ustanovenia § 6 zákona č. 530/2003 Z. z. o obchodnom registri (ďalej len „zákon OR“). Predovšetkým zisťovali, či údaje uvedené v návrhu na zápis sa zhodujú s údajmi vyplývajúcimi z predložených príloh (§ 6 ods. 1 písm. e/). Takýto postup im ukladá zákon OR.“
+
+#### Judikatúra — Úplnosť návrhu, forma príloh a zhoda údajov
+
+Ide o príklady rozhodovania registrových súdov podľa zákona č. 530/2003 Z. z. V použitých vyhotoveniach chýba ECLI. Poučenia pripúšťajú odvolanie. Právoplatnosť ani výsledok prípadného odvolania sa nepodarilo overiť.
+
+**Deň prijatia rozhodnutia a deň jeho účinkov.** Jediný spoločník rozhodol 8. júla 2021, ale konateľov vymenoval a odvolal s účinnosťou od 1. augusta 2021. Vo formulári bol pri oboch zmenách uvedený 8. júl. Súd porovnal navrhnuté dátumy s obsahom rozhodnutia spoločníka a pre nesúlad podľa § 6 ods. 1 písm. e) námietky zamietol.
+
+> „Takto navrhovaný údaj týkajúci sa dňa skončenia funkcie konateľa a dňa vzniku funkcie konateľa nevyplýva z navrhovateľom predloženého rozhodnutia jediného spoločníka zo dňa 08.07.2021 z obsahu, ktorého však vyplýva menovanie a odvolanie konateľov spoločnosti s účinnosťou k 01.08.2021.“
+
+*Okresný súd Prešov, uznesenie z 24. 8. 2021, sp. zn. [4Nsre/37/2021](https://obcan.justice.sk/content/public/item/ba7fb5e1-c093-466b-8c9c-c959aca04230), IČS 8121206735. Body 1 až 4.*
+
+**Zápisnica predložená až s námietkami.** Zápisnica z mimoriadneho valného zhromaždenia preukazovala skončenie funkcie konateľa 4. októbra 2021. Navrhovateľ však v námietkovom konaní nepredložil aj tlačivo návrhu s týmto dátumom. Súd preto námietky zamietol. Rozhodujúce bolo, že nesúlad s obsahom návrhu pretrval aj po doplnení listiny.
+
+*Okresný súd Prešov, uznesenie z 20. 10. 2021, sp. zn. [4Nsre/42/2021](https://obcan.justice.sk/content/public/item/8180d4f7-c8e4-4f64-a870-e12ff98e0b5e), IČS 8121208443. Body 1 až 3.*
+
+**Opravená zápisnica bez zodpovedajúcej zmeny návrhu.** Pôvodné listiny viazali účinky vzdania sa funkcie na zápis zmeny do registra. Po výhrade k forme vzdania sa funkcie navrhovateľ predložil ďalšie oznámenie a upravenú zápisnicu s účinkami ku dňu zasadnutia valného zhromaždenia 7. júla 2021. Chýbal však nový návrh s rovnakým dňom skončenia funkcie. Konečný dôvod zamietnutia námietok súd výslovne spojil s § 6 ods. 1 písm. e).
+
+*Okresný súd Trenčín, uznesenie z 24. 8. 2021, sp. zn. [38Nsre/48/2021](https://obcan.justice.sk/content/public/item/d0a211b9-bfba-4ae9-aa49-028ea36c49bc), IČS 3121904808. Záver odôvodnenia.*
+
+**Skoršie odvolanie konateľa.** Navrhovateľ predložil dodatok k zápisnici z februára 2021. Nevysvetlil však skoršie odvolanie konateľa zo 14. júla 2020 a k rozhodnutiam z tohto dňa nepredložil listiny. Súd pri zamietnutí námietok zdôraznil deklaratórny účinok zápisu zmeny konateľa. Pri porovnávaní návrhu s prílohami preto v tejto veci záležalo aj na skorších rozhodnutiach spoločníkov.
+
+> „Funkcia konateľa s.r.o. vzniká alebo zaniká ku dňu, ktorý určili spoločníci spoločnosti. Z uvedeného dôvodu zmena konateľa nenastáva až zápisom do obchodného registra SR.“
+
+*Okresný súd Prešov, uznesenie z 7. 4. 2021, sp. zn. [5Nsre/14/2021](https://obcan.justice.sk/content/public/item/5eba38a1-da00-432a-99f0-1d5039ca57ee), IČS 8121202438. Body 13 a 14.*
+
+**Doplnenie chýbajúcej prílohy a preukázanie konkrétneho údaja.** Navrhovateľ k námietkam priložil pôvodne chýbajúcu notársku zápisnicu. Súd napriek tomu zamietol námietky, pretože navrhovaný deň skončenia funkcie členov predstavenstva a dozornej rady z listín a pravidiel o funkčnom období nevyplýval. Pri posúdení treba odlíšiť prítomnosť prílohy podľa § 6 ods. 1 písm. c) od preukázania údaja podľa písm. e). Súd odkázal na rozsudok NS SR sp. zn. 2Obdo/17/2012. Samotné uznesenie registrového súdu neurčuje náhradný dátum skončenia funkcie.
+
+*Okresný súd Prešov, uznesenie z 28. 1. 2021, sp. zn. [5Nsre/3/2021](https://obcan.justice.sk/content/public/item/78358b37-1a6e-4171-b362-3fa14e02676b), IČS 8121200598. Body 1, 3 a 9 až 12.*
+
+**Nezrozumiteľnosť návrhu po odstránení vady formy.** Navrhovateľ žiadal výmaz konateľa ku dňu 12. októbra 2020. Súd považoval pôvodnú výhradu k forme za odstránenú, ale pre rozpor medzi požadovaným dňom a neskorším vzdaním sa funkcie návrh vyhodnotil ako nezrozumiteľný podľa § 6 ods. 1 písm. b) v spojení s ods. 3 písm. d). Bod 16 uvádza podpis 6. novembra a údajné doručenie už 5. novembra 2020. Poradie týchto úkonov preto nemožno spoľahlivo rekonštruovať. Číselný odkaz na Obchodný zákonník v bode 1 je tiež nepresný.
+
+*Okresný súd Prešov, uznesenie z 24. 11. 2020, sp. zn. [5Nsre/85/2020](https://obcan.justice.sk/content/public/item/6e7422b0-d4a7-43c0-9540-8d71ea60b883), IČS 8120213110. Body 1 a 15 až 17.*
 
 ### § 7
 
@@ -476,3 +530,19 @@ Odsek 23 previerkou nadväzuje na § 2 ods. 3 — pred zápisom údajov o koneč
 
 - *NS SR* [4Obdo/54/2020](https://obcan.justice.sk/content/public/item/c050c322-043b-4174-b896-29b51f2360a1) — 30. 9. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-54-2020.md)
   > „Osobe, ktorá má priznané postavenie osoby s dlhodobým pobytom v inom členskom štáte, zákon o pobyte cudzincov len zjednodušuje proces udelenia prechodného pobytu tým, že nemusí prikladať k žiadosti o prechodný pobyt doklad potvrdzujúci bezúhonnosť, rovnako ako nemusí ani predkladať potvrdenie, že netrpí chorobou ohrozujúcou verejné zdravie, neznamená to však v zmysle slovenskej právnej úpravy, že by táto osoba mala povolený pobyt na území SR, teda že by spĺňala podmienky v zmysle § 7 ods. 14 zákona č. 530/2003 Z. z.“
+
+#### Judikatúra — Osobitné kontroly pri zápise spoločnosti a konateľa
+
+Ide o príklady rozhodovania registrových súdov podľa zákona č. 530/2003 Z. z. V použitých vyhotoveniach chýba ECLI. Poučenia pripúšťajú odvolanie. Právoplatnosť ani výsledok prípadného odvolania sa nepodarilo overiť.
+
+**Kontrola údajov o zakladateľovi.** V znení účinnom 25. apríla 2023 upravoval kontrolu v informačnom systéme Sociálnej poisťovne § 7 ods. 17. V znení komentovanom v tejto kapitole ide o odsek 20. Neúplnosť návrhu v časti IČO sa podaním námietok odstránila. Navrhovateľ predložil aj potvrdenie, podľa ktorého pobočka k 14. aprílu 2023 neevidovala pohľadávku. Pri overení 24. apríla 2023 však súd zistil záznam o nesplnení povinnosti, na ktorý sa podľa § 170 ods. 21 zákona o sociálnom poistení vzťahoval režim evidovaného nedoplatku. Námietky preto zamietol.
+
+> „Nedostatok neúplného návrhu bol námietkami odstránený.“
+
+*Okresný súd Trenčín, uznesenie z 25. 4. 2023, sp. zn. [40Nsre/16/2023](https://obcan.justice.sk/content/public/item/61c4e720-47bc-47d2-b042-3caf17570d47), IČS 3123903506. Záver odôvodnenia.*
+
+**Opätovné preverenie konateľa pri námietkach.** Registrový súd podľa druhej vety vtedajšieho § 7 ods. 18 opätovne preveril, či je navrhovaný konateľ vedený ako povinný v registri vydaných poverení na vykonanie exekúcie. V komentovanom znení túto kontrolu upravuje odsek 21. Navrhovateľ na preukázanie zastavenia exekúcie predložil uznesenie o vyhlásení konkurzu. Záznam v registri pretrvával a súd nedostal ani vyžiadané stanovisko zastupujúceho exekútora. Skončenie exekúcie preto nepovažoval za preukázané a námietky zamietol.
+
+> „Vyššie uvedené závery nemôže vykonať registrový súd v konaní vo veciach obchodného registra.“
+
+*Okresný súd Trenčín, uznesenie z 25. 4. 2023, sp. zn. [40Nsre/17/2023](https://obcan.justice.sk/content/public/item/c8cfdf91-b1ad-4748-9237-3ed508f05c16), IČS 3123903351. Záver odôvodnenia.*
